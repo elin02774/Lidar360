@@ -1,0 +1,7 @@
+Item,Part,Qty,Interface,Notes
+Microcontroller,ESP32-S3 Zero,1,USB-C,Native USB CDC; on-board WS2812 on GPIO 21
+Range sensor,Benewake TF-Luna,1,UART 115200 8N1,Single-point ToF; 0.2-8 m; 100 Hz default
+Stepper driver,TMC2209 module,1,STEP/DIR + UART,0.11 ohm sense resistors; UART address 0
+Stepper motor,17HE08-1004S,1,,NEMA 17; 1.8 deg/step
+Timing belt,GT2 closed loop 142 mm (2M-142),2,,Motor to layshaft and layshaft to rotor
+Printed parts,cad/lidar_v0.3.4.3mf,1,,Bambu Studio project; 3 plates

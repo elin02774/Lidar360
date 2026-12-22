@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pio/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Raw logs are kept out of the repository
+experiments/data/
